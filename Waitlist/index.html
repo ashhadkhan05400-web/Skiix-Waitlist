@@ -986,7 +986,7 @@
 
   // Real queue number, pulled from the Sheet via the Apps Script doGet route.
   // Falls back to a cached cosmetic estimate if the fetch fails for any reason.
-  const QUEUE_OFFSET = 4; // first signup = #5
+  const QUEUE_OFFSET = 500; // first signup = #5
 
   async function getQueueNumber() {
     try {
